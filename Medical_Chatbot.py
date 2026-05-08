@@ -402,8 +402,8 @@ with left_col:
         </div>
         """, unsafe_allow_html=True)
 
-    db_password = "Varunhanu@135"
-    gemini_api_key = "AIzaSyCcrxvkiYW4apof1a5rcHpe5xady-xr1Rw"
+    db_password = "YOUR_DB_PASSWORD"
+    gemini_api_key = "YOUR_GEMINI_API_KEY"
 
     use_hindi = st.checkbox("Use Hindi/Hinglish IN")
 
