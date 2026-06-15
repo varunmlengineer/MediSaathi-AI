@@ -1,4 +1,4 @@
-# MediSaathi AI 🩺💙
+# MediSaathi AI 
 
 MediSaathi AI is a hybrid healthcare navigation chatbot built using Python, Streamlit, MySQL, and Gemini AI.
 
@@ -6,9 +6,9 @@ The project is designed to help users quickly identify the appropriate medical s
 
 ---
 
-# 🚀 Core Features
+#  Core Features
 
-## 🔍 Hybrid Healthcare Search System
+##  Hybrid Healthcare Search System
 
 MediSaathi AI supports two intelligent healthcare search modes:
 
@@ -37,7 +37,7 @@ This allows location-based healthcare navigation across multiple Indian cities.
 
 ---
 
-# 🤖 AI Features
+# AI Features
 
 - Gemini AI conversational integration
 - AI intent classification
@@ -75,7 +75,7 @@ Examples of supported specialists:
 
 ---
 
-# 🧠 Technical Concepts Used
+#  Technical Concepts Used
 
 ## Python Concepts
 - Functions
@@ -104,7 +104,7 @@ Examples of supported specialists:
 
 ---
 
-# 💻 Tech Stack
+#  Tech Stack
 
 - Python
 - Streamlit
@@ -114,7 +114,7 @@ Examples of supported specialists:
 
 ---
 
-# 📍 Future Scope
+# Future Scope
 
 - Appointment booking system
 - Real-time hospital APIs
